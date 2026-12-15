@@ -1,0 +1,943 @@
+[1797044720.064500000] [SERVER] listening port=60736 demo=1 metadata=in-memory
+[1797044720.069148000] [LOGIN] user=Ken group=AOS-students fd=5
+[1797044720.073074000] [COMMAND] user=Ken command=create file=rr.bin
+[1797044720.073113000] [CAPABILITY][OPERATION] Ken: Empty
+[1797044720.073129000] [CAPABILITY][OPERATION] Barbie: Empty
+[1797044720.073148000] [CAPABILITY][OPERATION] Alice: Empty
+[1797044720.073162000] [CAPABILITY][OPERATION] Bob: Empty
+[1797044720.073184000] [CAPABILITY][OPERATION] David: Empty
+[1797044720.073191000] [CAPABILITY][OPERATION] Carol: Empty
+[1797044720.073267000] [CAPABILITY][CREATE] Ken: rr.bin:rw
+[1797044720.073271000] [CAPABILITY][CREATE] Barbie: rr.bin:rw
+[1797044720.073273000] [CAPABILITY][CREATE] Alice: rr.bin:rw
+[1797044720.073276000] [CAPABILITY][CREATE] Bob: rr.bin:rw
+[1797044720.073278000] [CAPABILITY][CREATE] David: rr.bin:rw
+[1797044720.073281000] [CAPABILITY][CREATE] Carol: rr.bin:rw
+[1797044720.073367000] [COMMAND] user=Ken command=write file=rr.bin
+[1797044720.073373000] [CAPABILITY][OPERATION] Ken: rr.bin:rw
+[1797044720.073375000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw
+[1797044720.073378000] [CAPABILITY][OPERATION] Alice: rr.bin:rw
+[1797044720.073380000] [CAPABILITY][OPERATION] Bob: rr.bin:rw
+[1797044720.073383000] [CAPABILITY][OPERATION] David: rr.bin:rw
+[1797044720.073385000] [CAPABILITY][OPERATION] Carol: rr.bin:rw
+[1797044720.073388000] [CAPABILITY] user=Ken file=rr.bin query=WRITE result=granted stage=initial
+[1797044720.073390000] [LOCK] REQUEST file=rr.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044720.073393000] [LOCK] ACQUIRED file=rr.bin user=Ken mode=WRITE ticket=0 readers=0 writer=Ken
+[1797044720.073396000] [CAPABILITY] user=Ken file=rr.bin query=WRITE result=granted stage=recheck
+[1797044720.073398000] [CAPABILITY][QUERY] Ken: rr.bin:rw
+[1797044720.073400000] [CAPABILITY][QUERY] Barbie: rr.bin:rw
+[1797044720.073403000] [CAPABILITY][QUERY] Alice: rr.bin:rw
+[1797044720.073405000] [CAPABILITY][QUERY] Bob: rr.bin:rw
+[1797044720.073407000] [CAPABILITY][QUERY] David: rr.bin:rw
+[1797044720.073410000] [CAPABILITY][QUERY] Carol: rr.bin:rw
+[1797044720.269997000] [TRANSFER] fd=5 bytes=131072/131072
+[1797044720.270246000] [TRANSFER] file=rr.bin user=Ken WRITE COMMITTED
+[1797044720.270251000] [LOCK] RELEASED file=rr.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044720.270660000] [LOGIN] user=Barbie group=AOS-students fd=6
+[1797044720.270811000] [LOGIN] user=Alice group=AOS-students fd=7
+[1797044720.270888000] [COMMAND] user=Barbie command=read file=rr.bin
+[1797044720.270895000] [CAPABILITY][OPERATION] Ken: rr.bin:rw
+[1797044720.270898000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw
+[1797044720.270901000] [CAPABILITY][OPERATION] Alice: rr.bin:rw
+[1797044720.270905000] [CAPABILITY][OPERATION] Bob: rr.bin:rw
+[1797044720.270952000] [CAPABILITY][OPERATION] David: rr.bin:rw
+[1797044720.270955000] [CAPABILITY][OPERATION] Carol: rr.bin:rw
+[1797044720.270958000] [CAPABILITY] user=Barbie file=rr.bin query=READ result=granted stage=initial
+[1797044720.270960000] [LOCK] REQUEST file=rr.bin user=Barbie mode=READ ticket=1 readers=0 writer=none
+[1797044720.270962000] [LOCK] ACQUIRED file=rr.bin user=Barbie mode=READ ticket=1 readers=1 writer=none
+[1797044720.270963000] [CAPABILITY] user=Barbie file=rr.bin query=READ result=granted stage=recheck
+[1797044720.270965000] [CAPABILITY][QUERY] Ken: rr.bin:rw
+[1797044720.270967000] [CAPABILITY][QUERY] Barbie: rr.bin:rw
+[1797044720.270968000] [CAPABILITY][QUERY] Alice: rr.bin:rw
+[1797044720.270976000] [CAPABILITY][QUERY] Bob: rr.bin:rw
+[1797044720.270978000] [CAPABILITY][QUERY] David: rr.bin:rw
+[1797044720.270980000] [CAPABILITY][QUERY] Carol: rr.bin:rw
+[1797044720.463338000] [COMMAND] user=Alice command=read file=rr.bin
+[1797044720.463383000] [CAPABILITY][OPERATION] Ken: rr.bin:rw
+[1797044720.463391000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw
+[1797044720.463396000] [CAPABILITY][OPERATION] Alice: rr.bin:rw
+[1797044720.463401000] [CAPABILITY][OPERATION] Bob: rr.bin:rw
+[1797044720.463406000] [CAPABILITY][OPERATION] David: rr.bin:rw
+[1797044720.463422000] [CAPABILITY][OPERATION] Carol: rr.bin:rw
+[1797044720.463427000] [CAPABILITY] user=Alice file=rr.bin query=READ result=granted stage=initial
+[1797044720.463432000] [LOCK] REQUEST file=rr.bin user=Alice mode=READ ticket=2 readers=1 writer=none
+[1797044720.463436000] [LOCK] ACQUIRED file=rr.bin user=Alice mode=READ ticket=2 readers=2 writer=none
+[1797044720.463441000] [CAPABILITY] user=Alice file=rr.bin query=READ result=granted stage=recheck
+[1797044720.463445000] [CAPABILITY][QUERY] Ken: rr.bin:rw
+[1797044720.463450000] [CAPABILITY][QUERY] Barbie: rr.bin:rw
+[1797044720.463454000] [CAPABILITY][QUERY] Alice: rr.bin:rw
+[1797044720.463458000] [CAPABILITY][QUERY] Bob: rr.bin:rw
+[1797044720.463463000] [CAPABILITY][QUERY] David: rr.bin:rw
+[1797044720.463467000] [CAPABILITY][QUERY] Carol: rr.bin:rw
+[1797044720.469449000] [TRANSFER] fd=6 bytes=131072/131072
+[1797044720.654531000] [TRANSFER] file=rr.bin user=Barbie READ COMPLETE
+[1797044720.654582000] [LOCK] RELEASED file=rr.bin user=Barbie mode=READ ticket=0 readers=1 writer=none
+[1797044720.659663000] [TRANSFER] fd=7 bytes=131072/131072
+[1797044720.659723000] [TRANSFER] file=rr.bin user=Alice READ COMPLETE
+[1797044720.659733000] [LOCK] RELEASED file=rr.bin user=Alice mode=READ ticket=0 readers=0 writer=none
+[1797044720.660903000] [COMMAND] user=Ken command=create file=rw.bin
+[1797044720.661042000] [CAPABILITY][OPERATION] Ken: rr.bin:rw
+[1797044720.661054000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw
+[1797044720.661062000] [CAPABILITY][OPERATION] Alice: rr.bin:rw
+[1797044720.661069000] [CAPABILITY][OPERATION] Bob: rr.bin:rw
+[1797044720.661075000] [CAPABILITY][OPERATION] David: rr.bin:rw
+[1797044720.661081000] [CAPABILITY][OPERATION] Carol: rr.bin:rw
+[1797044720.661314000] [CAPABILITY][CREATE] Ken: rr.bin:rw rw.bin:rw
+[1797044720.661330000] [CAPABILITY][CREATE] Barbie: rr.bin:rw rw.bin:rw
+[1797044720.661346000] [CAPABILITY][CREATE] Alice: rr.bin:rw rw.bin:rw
+[1797044720.661355000] [CAPABILITY][CREATE] Bob: rr.bin:rw rw.bin:rw
+[1797044720.661361000] [CAPABILITY][CREATE] David: rr.bin:rw rw.bin:rw
+[1797044720.661366000] [CAPABILITY][CREATE] Carol: rr.bin:rw rw.bin:rw
+[1797044720.661496000] [COMMAND] user=Ken command=write file=rw.bin
+[1797044720.661505000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw
+[1797044720.661511000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw
+[1797044720.661517000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw
+[1797044720.661524000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw
+[1797044720.661530000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw
+[1797044720.661537000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw
+[1797044720.661544000] [CAPABILITY] user=Ken file=rw.bin query=WRITE result=granted stage=initial
+[1797044720.661550000] [LOCK] REQUEST file=rw.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044720.661555000] [LOCK] ACQUIRED file=rw.bin user=Ken mode=WRITE ticket=0 readers=0 writer=Ken
+[1797044720.661560000] [CAPABILITY] user=Ken file=rw.bin query=WRITE result=granted stage=recheck
+[1797044720.661565000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw
+[1797044720.661570000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw
+[1797044720.661575000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw
+[1797044720.661580000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw
+[1797044720.661585000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw
+[1797044720.661591000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw
+[1797044720.857608000] [TRANSFER] fd=5 bytes=131072/131072
+[1797044720.858057000] [TRANSFER] file=rw.bin user=Ken WRITE COMMITTED
+[1797044720.858064000] [LOCK] RELEASED file=rw.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044720.858566000] [LOGIN] user=Barbie group=AOS-students fd=8
+[1797044720.858851000] [LOGIN] user=Alice group=AOS-students fd=9
+[1797044720.859090000] [LOGIN] user=Bob group=CSE-students fd=10
+[1797044720.859217000] [COMMAND] user=Barbie command=read file=rw.bin
+[1797044720.859228000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw
+[1797044720.859233000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw
+[1797044720.859246000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw
+[1797044720.859251000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw
+[1797044720.859255000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw
+[1797044720.859258000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw
+[1797044720.859262000] [CAPABILITY] user=Barbie file=rw.bin query=READ result=granted stage=initial
+[1797044720.859265000] [LOCK] REQUEST file=rw.bin user=Barbie mode=READ ticket=1 readers=0 writer=none
+[1797044720.859269000] [LOCK] ACQUIRED file=rw.bin user=Barbie mode=READ ticket=1 readers=1 writer=none
+[1797044720.859272000] [CAPABILITY] user=Barbie file=rw.bin query=READ result=granted stage=recheck
+[1797044720.859276000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw
+[1797044720.859279000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw
+[1797044720.859283000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw
+[1797044720.859286000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw
+[1797044720.859290000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw
+[1797044720.859293000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw
+[1797044721.051460000] [COMMAND] user=Alice command=read file=rw.bin
+[1797044721.051513000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw
+[1797044721.051524000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw
+[1797044721.051531000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw
+[1797044721.051536000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw
+[1797044721.051541000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw
+[1797044721.051547000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw
+[1797044721.051554000] [CAPABILITY] user=Alice file=rw.bin query=READ result=granted stage=initial
+[1797044721.051559000] [LOCK] REQUEST file=rw.bin user=Alice mode=READ ticket=2 readers=1 writer=none
+[1797044721.051564000] [LOCK] ACQUIRED file=rw.bin user=Alice mode=READ ticket=2 readers=2 writer=none
+[1797044721.051569000] [CAPABILITY] user=Alice file=rw.bin query=READ result=granted stage=recheck
+[1797044721.051574000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw
+[1797044721.051579000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw
+[1797044721.051583000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw
+[1797044721.051587000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw
+[1797044721.051592000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw
+[1797044721.051596000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw
+[1797044721.057582000] [TRANSFER] fd=8 bytes=131072/131072
+[1797044721.240952000] [COMMAND] user=Bob command=write file=rw.bin
+[1797044721.241021000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw
+[1797044721.241035000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw
+[1797044721.241045000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw
+[1797044721.241055000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw
+[1797044721.241064000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw
+[1797044721.241074000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw
+[1797044721.241085000] [CAPABILITY] user=Bob file=rw.bin query=WRITE result=granted stage=initial
+[1797044721.241095000] [LOCK] REQUEST file=rw.bin user=Bob mode=WRITE ticket=3 readers=2 writer=none
+[1797044721.241104000] [LOCK] WAITING file=rw.bin user=Bob mode=WRITE ticket=3 readers=2 writer=none
+[1797044721.241276000] [TRANSFER] file=rw.bin user=Barbie READ COMPLETE
+[1797044721.241300000] [LOCK] RELEASED file=rw.bin user=Barbie mode=READ ticket=0 readers=1 writer=none
+[1797044721.246263000] [TRANSFER] fd=9 bytes=131072/131072
+[1797044721.246344000] [TRANSFER] file=rw.bin user=Alice READ COMPLETE
+[1797044721.246357000] [LOCK] RELEASED file=rw.bin user=Alice mode=READ ticket=0 readers=0 writer=none
+[1797044721.246375000] [LOCK] ACQUIRED file=rw.bin user=Bob mode=WRITE ticket=3 readers=0 writer=Bob
+[1797044721.246391000] [CAPABILITY] user=Bob file=rw.bin query=WRITE result=granted stage=recheck
+[1797044721.246401000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw
+[1797044721.246409000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw
+[1797044721.246436000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw
+[1797044721.246444000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw
+[1797044721.246450000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw
+[1797044721.246457000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw
+[1797044721.252188000] [TRANSFER] fd=10 bytes=3/3
+[1797044721.252956000] [TRANSFER] file=rw.bin user=Bob WRITE COMMITTED
+[1797044721.252968000] [LOCK] RELEASED file=rw.bin user=Bob mode=WRITE ticket=0 readers=0 writer=none
+[1797044721.254338000] [COMMAND] user=Ken command=create file=wr.bin
+[1797044721.254385000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw
+[1797044721.254397000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw
+[1797044721.254406000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw
+[1797044721.254414000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw
+[1797044721.254421000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw
+[1797044721.254429000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw
+[1797044721.254621000] [CAPABILITY][CREATE] Ken: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254634000] [CAPABILITY][CREATE] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254643000] [CAPABILITY][CREATE] Alice: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254653000] [CAPABILITY][CREATE] Bob: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254662000] [CAPABILITY][CREATE] David: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254670000] [CAPABILITY][CREATE] Carol: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254856000] [COMMAND] user=Ken command=write file=wr.bin
+[1797044721.254875000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254885000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254893000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254900000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254907000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254914000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254922000] [CAPABILITY] user=Ken file=wr.bin query=WRITE result=granted stage=initial
+[1797044721.254929000] [LOCK] REQUEST file=wr.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044721.254936000] [LOCK] ACQUIRED file=wr.bin user=Ken mode=WRITE ticket=0 readers=0 writer=Ken
+[1797044721.254943000] [CAPABILITY] user=Ken file=wr.bin query=WRITE result=granted stage=recheck
+[1797044721.254950000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254957000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254964000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254972000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254979000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.254986000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.450909000] [TRANSFER] fd=5 bytes=131072/131072
+[1797044721.451330000] [TRANSFER] file=wr.bin user=Ken WRITE COMMITTED
+[1797044721.451337000] [LOCK] RELEASED file=wr.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044721.451852000] [LOGIN] user=Alice group=AOS-students fd=11
+[1797044721.452085000] [LOGIN] user=Bob group=CSE-students fd=12
+[1797044721.452204000] [COMMAND] user=Alice command=write file=wr.bin
+[1797044721.452220000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452226000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452232000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452237000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452241000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452246000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452254000] [CAPABILITY] user=Alice file=wr.bin query=WRITE result=granted stage=initial
+[1797044721.452259000] [LOCK] REQUEST file=wr.bin user=Alice mode=WRITE ticket=1 readers=0 writer=none
+[1797044721.452263000] [LOCK] ACQUIRED file=wr.bin user=Alice mode=WRITE ticket=1 readers=0 writer=Alice
+[1797044721.452278000] [CAPABILITY] user=Alice file=wr.bin query=WRITE result=granted stage=recheck
+[1797044721.452283000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452287000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452291000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452295000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452299000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452303000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452626000] [COMMAND] user=Bob command=read file=wr.bin
+[1797044721.452645000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452652000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452658000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452663000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452667000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452671000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.452675000] [CAPABILITY] user=Bob file=wr.bin query=READ result=granted stage=initial
+[1797044721.452679000] [LOCK] REQUEST file=wr.bin user=Bob mode=READ ticket=2 readers=0 writer=Alice
+[1797044721.452683000] [LOCK] WAITING file=wr.bin user=Bob mode=READ ticket=2 readers=0 writer=Alice
+[1797044721.465303000] [TRANSFER] fd=11 bytes=3/3
+[1797044721.465586000] [TRANSFER] file=wr.bin user=Alice WRITE COMMITTED
+[1797044721.465593000] [LOCK] RELEASED file=wr.bin user=Alice mode=WRITE ticket=0 readers=0 writer=none
+[1797044721.465609000] [LOCK] ACQUIRED file=wr.bin user=Bob mode=READ ticket=2 readers=1 writer=none
+[1797044721.465621000] [CAPABILITY] user=Bob file=wr.bin query=READ result=granted stage=recheck
+[1797044721.465627000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.465632000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.465649000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.465656000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.465660000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.465664000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.471985000] [TRANSFER] fd=12 bytes=3/3
+[1797044721.472013000] [TRANSFER] file=wr.bin user=Bob READ COMPLETE
+[1797044721.472018000] [LOCK] RELEASED file=wr.bin user=Bob mode=READ ticket=0 readers=0 writer=none
+[1797044721.472977000] [COMMAND] user=Ken command=create file=ww.bin
+[1797044721.472989000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.472994000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.472999000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.473003000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.473008000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.473012000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw
+[1797044721.473127000] [CAPABILITY][CREATE] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473133000] [CAPABILITY][CREATE] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473138000] [CAPABILITY][CREATE] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473142000] [CAPABILITY][CREATE] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473146000] [CAPABILITY][CREATE] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473150000] [CAPABILITY][CREATE] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473269000] [COMMAND] user=Ken command=write file=ww.bin
+[1797044721.473277000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473281000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473285000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473296000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473300000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473304000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473309000] [CAPABILITY] user=Ken file=ww.bin query=WRITE result=granted stage=initial
+[1797044721.473313000] [LOCK] REQUEST file=ww.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044721.473317000] [LOCK] ACQUIRED file=ww.bin user=Ken mode=WRITE ticket=0 readers=0 writer=Ken
+[1797044721.473322000] [CAPABILITY] user=Ken file=ww.bin query=WRITE result=granted stage=recheck
+[1797044721.473326000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473330000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473334000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473338000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473341000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.473345000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.672161000] [TRANSFER] fd=5 bytes=131072/131072
+[1797044721.672731000] [TRANSFER] file=ww.bin user=Ken WRITE COMMITTED
+[1797044721.672747000] [LOCK] RELEASED file=ww.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044721.673283000] [LOGIN] user=Alice group=AOS-students fd=13
+[1797044721.673486000] [LOGIN] user=Bob group=CSE-students fd=14
+[1797044721.673585000] [COMMAND] user=Alice command=write file=ww.bin
+[1797044721.673601000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673610000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673617000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673622000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673629000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673635000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673641000] [CAPABILITY] user=Alice file=ww.bin query=WRITE result=granted stage=initial
+[1797044721.673647000] [LOCK] REQUEST file=ww.bin user=Alice mode=WRITE ticket=1 readers=0 writer=none
+[1797044721.673651000] [LOCK] ACQUIRED file=ww.bin user=Alice mode=WRITE ticket=1 readers=0 writer=Alice
+[1797044721.673656000] [CAPABILITY] user=Alice file=ww.bin query=WRITE result=granted stage=recheck
+[1797044721.673661000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673667000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673673000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673679000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673685000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673690000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673942000] [COMMAND] user=Bob command=write file=ww.bin
+[1797044721.673954000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673961000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673966000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673972000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673977000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673982000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.673987000] [CAPABILITY] user=Bob file=ww.bin query=WRITE result=granted stage=initial
+[1797044721.673992000] [LOCK] REQUEST file=ww.bin user=Bob mode=WRITE ticket=2 readers=0 writer=Alice
+[1797044721.673997000] [LOCK] WAITING file=ww.bin user=Bob mode=WRITE ticket=2 readers=0 writer=Alice
+[1797044721.686054000] [TRANSFER] fd=13 bytes=1/1
+[1797044721.686500000] [TRANSFER] file=ww.bin user=Alice WRITE COMMITTED
+[1797044721.686509000] [LOCK] RELEASED file=ww.bin user=Alice mode=WRITE ticket=0 readers=0 writer=none
+[1797044721.686525000] [LOCK] ACQUIRED file=ww.bin user=Bob mode=WRITE ticket=2 readers=0 writer=Bob
+[1797044721.686538000] [CAPABILITY] user=Bob file=ww.bin query=WRITE result=granted stage=recheck
+[1797044721.686546000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.686553000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.686560000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.686566000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.686573000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.686579000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.693151000] [TRANSFER] fd=14 bytes=1/1
+[1797044721.693549000] [TRANSFER] file=ww.bin user=Bob WRITE COMMITTED
+[1797044721.693557000] [LOCK] RELEASED file=ww.bin user=Bob mode=WRITE ticket=0 readers=0 writer=none
+[1797044721.693659000] [COMMAND] user=Ken command=read file=ww.bin
+[1797044721.693670000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.693676000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.693682000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.693690000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.693696000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.693701000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.693707000] [CAPABILITY] user=Ken file=ww.bin query=READ result=granted stage=initial
+[1797044721.693713000] [LOCK] REQUEST file=ww.bin user=Ken mode=READ ticket=3 readers=0 writer=none
+[1797044721.693718000] [LOCK] ACQUIRED file=ww.bin user=Ken mode=READ ticket=3 readers=1 writer=none
+[1797044721.693723000] [CAPABILITY] user=Ken file=ww.bin query=READ result=granted stage=recheck
+[1797044721.693728000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.693733000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.693738000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.693743000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.693748000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.693753000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.700085000] [TRANSFER] fd=5 bytes=2/2
+[1797044721.700166000] [TRANSFER] file=ww.bin user=Ken READ COMPLETE
+[1797044721.700176000] [LOCK] RELEASED file=ww.bin user=Ken mode=READ ticket=0 readers=0 writer=none
+[1797044721.701408000] [COMMAND] user=Ken command=create file=diff_a.bin
+[1797044721.701430000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.701438000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.701446000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.701455000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.701463000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.701471000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw
+[1797044721.701627000] [CAPABILITY][CREATE] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701635000] [CAPABILITY][CREATE] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701641000] [CAPABILITY][CREATE] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701648000] [CAPABILITY][CREATE] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701654000] [CAPABILITY][CREATE] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701669000] [CAPABILITY][CREATE] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701805000] [COMMAND] user=Ken command=write file=diff_a.bin
+[1797044721.701819000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701826000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701833000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701839000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701845000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701851000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701858000] [CAPABILITY] user=Ken file=diff_a.bin query=WRITE result=granted stage=initial
+[1797044721.701864000] [LOCK] REQUEST file=diff_a.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044721.701870000] [LOCK] ACQUIRED file=diff_a.bin user=Ken mode=WRITE ticket=0 readers=0 writer=Ken
+[1797044721.701876000] [CAPABILITY] user=Ken file=diff_a.bin query=WRITE result=granted stage=recheck
+[1797044721.701882000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701888000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701894000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701899000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701905000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.701911000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.901584000] [TRANSFER] fd=5 bytes=131072/131072
+[1797044721.902073000] [TRANSFER] file=diff_a.bin user=Ken WRITE COMMITTED
+[1797044721.902085000] [LOCK] RELEASED file=diff_a.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044721.902404000] [COMMAND] user=Ken command=create file=diff_b.bin
+[1797044721.902413000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.902420000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.902426000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.902432000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.902438000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.902444000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw
+[1797044721.902557000] [CAPABILITY][CREATE] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902564000] [CAPABILITY][CREATE] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902569000] [CAPABILITY][CREATE] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902574000] [CAPABILITY][CREATE] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902579000] [CAPABILITY][CREATE] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902585000] [CAPABILITY][CREATE] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902702000] [COMMAND] user=Ken command=write file=diff_b.bin
+[1797044721.902711000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902716000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902722000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902727000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902742000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902748000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902753000] [CAPABILITY] user=Ken file=diff_b.bin query=WRITE result=granted stage=initial
+[1797044721.902758000] [LOCK] REQUEST file=diff_b.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044721.902762000] [LOCK] ACQUIRED file=diff_b.bin user=Ken mode=WRITE ticket=0 readers=0 writer=Ken
+[1797044721.902767000] [CAPABILITY] user=Ken file=diff_b.bin query=WRITE result=granted stage=recheck
+[1797044721.902773000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902778000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902783000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902788000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902793000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044721.902799000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.102673000] [TRANSFER] fd=5 bytes=131072/131072
+[1797044722.103298000] [TRANSFER] file=diff_b.bin user=Ken WRITE COMMITTED
+[1797044722.103312000] [LOCK] RELEASED file=diff_b.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044722.103965000] [LOGIN] user=Alice group=AOS-students fd=15
+[1797044722.104730000] [LOGIN] user=Bob group=CSE-students fd=16
+[1797044722.104923000] [COMMAND] user=Alice command=write file=diff_a.bin
+[1797044722.104949000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.104962000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.104971000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.104979000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.104987000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.104996000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105005000] [CAPABILITY] user=Alice file=diff_a.bin query=WRITE result=granted stage=initial
+[1797044722.105013000] [LOCK] REQUEST file=diff_a.bin user=Alice mode=WRITE ticket=1 readers=0 writer=none
+[1797044722.105021000] [LOCK] ACQUIRED file=diff_a.bin user=Alice mode=WRITE ticket=1 readers=0 writer=Alice
+[1797044722.105028000] [CAPABILITY] user=Alice file=diff_a.bin query=WRITE result=granted stage=recheck
+[1797044722.105036000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105044000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105051000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105059000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105066000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105072000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105442000] [COMMAND] user=Bob command=read file=diff_b.bin
+[1797044722.105493000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105508000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105518000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105539000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105547000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105556000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105566000] [CAPABILITY] user=Bob file=diff_b.bin query=READ result=granted stage=initial
+[1797044722.105575000] [LOCK] REQUEST file=diff_b.bin user=Bob mode=READ ticket=1 readers=0 writer=none
+[1797044722.105585000] [LOCK] ACQUIRED file=diff_b.bin user=Bob mode=READ ticket=1 readers=1 writer=none
+[1797044722.105593000] [CAPABILITY] user=Bob file=diff_b.bin query=READ result=granted stage=recheck
+[1797044722.105603000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105612000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105621000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105630000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105639000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.105648000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.303780000] [TRANSFER] fd=16 bytes=131072/131072
+[1797044722.303911000] [TRANSFER] file=diff_b.bin user=Bob READ COMPLETE
+[1797044722.303933000] [LOCK] RELEASED file=diff_b.bin user=Bob mode=READ ticket=0 readers=0 writer=none
+[1797044722.310889000] [TRANSFER] fd=15 bytes=1/1
+[1797044722.311849000] [TRANSFER] file=diff_a.bin user=Alice WRITE COMMITTED
+[1797044722.311871000] [LOCK] RELEASED file=diff_a.bin user=Alice mode=WRITE ticket=0 readers=0 writer=none
+[1797044722.314227000] [COMMAND] user=Ken command=create file=disconnect.bin
+[1797044722.314263000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.314280000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.314290000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.314300000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.314311000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.314321000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw
+[1797044722.314522000] [CAPABILITY][CREATE] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314533000] [CAPABILITY][CREATE] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314556000] [CAPABILITY][CREATE] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314566000] [CAPABILITY][CREATE] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314576000] [CAPABILITY][CREATE] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314585000] [CAPABILITY][CREATE] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314805000] [COMMAND] user=Ken command=write file=disconnect.bin
+[1797044722.314828000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314840000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314860000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314885000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314895000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314905000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314914000] [CAPABILITY] user=Ken file=disconnect.bin query=WRITE result=granted stage=initial
+[1797044722.314923000] [LOCK] REQUEST file=disconnect.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044722.314931000] [LOCK] ACQUIRED file=disconnect.bin user=Ken mode=WRITE ticket=0 readers=0 writer=Ken
+[1797044722.314939000] [CAPABILITY] user=Ken file=disconnect.bin query=WRITE result=granted stage=recheck
+[1797044722.314949000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314959000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314975000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314985000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.314994000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.315003000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.513121000] [TRANSFER] fd=5 bytes=131072/131072
+[1797044722.513726000] [TRANSFER] file=disconnect.bin user=Ken WRITE COMMITTED
+[1797044722.513739000] [LOCK] RELEASED file=disconnect.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044722.514411000] [LOGIN] user=Alice group=AOS-students fd=17
+[1797044722.514708000] [LOGIN] user=Bob group=CSE-students fd=18
+[1797044722.514831000] [COMMAND] user=Alice command=read file=disconnect.bin
+[1797044722.514844000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.514852000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.514859000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.514866000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.514873000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.514879000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.514885000] [CAPABILITY] user=Alice file=disconnect.bin query=READ result=granted stage=initial
+[1797044722.514890000] [LOCK] REQUEST file=disconnect.bin user=Alice mode=READ ticket=1 readers=0 writer=none
+[1797044722.514895000] [LOCK] ACQUIRED file=disconnect.bin user=Alice mode=READ ticket=1 readers=1 writer=none
+[1797044722.514900000] [CAPABILITY] user=Alice file=disconnect.bin query=READ result=granted stage=recheck
+[1797044722.514906000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.514911000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.514916000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.514921000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.514927000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.514932000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.706807000] [COMMAND] user=Bob command=write file=disconnect.bin
+[1797044722.706903000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.706921000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.706934000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.706946000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.706958000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.706969000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.706982000] [CAPABILITY] user=Bob file=disconnect.bin query=WRITE result=granted stage=initial
+[1797044722.706992000] [LOCK] REQUEST file=disconnect.bin user=Bob mode=WRITE ticket=2 readers=1 writer=none
+[1797044722.707002000] [LOCK] WAITING file=disconnect.bin user=Bob mode=WRITE ticket=2 readers=1 writer=none
+[1797044722.711596000] [TRANSFER] fd=17 bytes=131072/131072
+[1797044722.711655000] [TRANSFER] file=disconnect.bin user=Alice READ FAILED
+[1797044722.711674000] [LOCK] RELEASED file=disconnect.bin user=Alice mode=READ ticket=0 readers=0 writer=none
+[1797044722.711698000] [DISCONNECT] user=Alice fd=17
+[1797044722.711706000] [LOCK] ACQUIRED file=disconnect.bin user=Bob mode=WRITE ticket=2 readers=0 writer=Bob
+[1797044722.711740000] [CAPABILITY] user=Bob file=disconnect.bin query=WRITE result=granted stage=recheck
+[1797044722.711759000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.711777000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.711793000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.711809000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.711824000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.711840000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.712673000] [TRANSFER] file=disconnect.bin user=Bob WRITE FAILED
+[1797044722.712712000] [LOCK] RELEASED file=disconnect.bin user=Bob mode=WRITE ticket=0 readers=0 writer=none
+[1797044722.712731000] [DISCONNECT] user=Bob fd=18
+[1797044722.719281000] [COMMAND] user=Ken command=read file=disconnect.bin
+[1797044722.719327000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.719345000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.719361000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.719378000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.719394000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.719410000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.719426000] [CAPABILITY] user=Ken file=disconnect.bin query=READ result=granted stage=initial
+[1797044722.719441000] [LOCK] REQUEST file=disconnect.bin user=Ken mode=READ ticket=3 readers=0 writer=none
+[1797044722.719455000] [LOCK] ACQUIRED file=disconnect.bin user=Ken mode=READ ticket=3 readers=1 writer=none
+[1797044722.719503000] [CAPABILITY] user=Ken file=disconnect.bin query=READ result=granted stage=recheck
+[1797044722.719520000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.719535000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.719549000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.719564000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.719578000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.719592000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.914060000] [TRANSFER] fd=5 bytes=131072/131072
+[1797044722.914198000] [TRANSFER] file=disconnect.bin user=Ken READ COMPLETE
+[1797044722.914220000] [LOCK] RELEASED file=disconnect.bin user=Ken mode=READ ticket=0 readers=0 writer=none
+[1797044722.916949000] [COMMAND] user=Ken command=create file=revoke.bin
+[1797044722.917008000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.917028000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.917045000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.917060000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.917076000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.917091000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044722.917433000] [CAPABILITY][CREATE] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917445000] [CAPABILITY][CREATE] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917454000] [CAPABILITY][CREATE] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917463000] [CAPABILITY][CREATE] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917472000] [CAPABILITY][CREATE] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917481000] [CAPABILITY][CREATE] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917662000] [COMMAND] user=Ken command=write file=revoke.bin
+[1797044722.917675000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917684000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917693000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917702000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917711000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917720000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917728000] [CAPABILITY] user=Ken file=revoke.bin query=WRITE result=granted stage=initial
+[1797044722.917749000] [LOCK] REQUEST file=revoke.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044722.917758000] [LOCK] ACQUIRED file=revoke.bin user=Ken mode=WRITE ticket=0 readers=0 writer=Ken
+[1797044722.917766000] [CAPABILITY] user=Ken file=revoke.bin query=WRITE result=granted stage=recheck
+[1797044722.917776000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917785000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917794000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917803000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917812000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044722.917821000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.120396000] [TRANSFER] fd=5 bytes=131072/131072
+[1797044723.121089000] [TRANSFER] file=revoke.bin user=Ken WRITE COMMITTED
+[1797044723.121114000] [LOCK] RELEASED file=revoke.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044723.122725000] [LOGIN] user=Alice group=AOS-students fd=17
+[1797044723.123398000] [LOGIN] user=Barbie group=AOS-students fd=18
+[1797044723.123641000] [COMMAND] user=Alice command=read file=revoke.bin
+[1797044723.123667000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.123677000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.123685000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.123693000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.123701000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.123708000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.123716000] [CAPABILITY] user=Alice file=revoke.bin query=READ result=granted stage=initial
+[1797044723.123722000] [LOCK] REQUEST file=revoke.bin user=Alice mode=READ ticket=1 readers=0 writer=none
+[1797044723.123727000] [LOCK] ACQUIRED file=revoke.bin user=Alice mode=READ ticket=1 readers=1 writer=none
+[1797044723.123733000] [CAPABILITY] user=Alice file=revoke.bin query=READ result=granted stage=recheck
+[1797044723.123739000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.123745000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.123752000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.123757000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.123763000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.123768000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.315995000] [COMMAND] user=Barbie command=write file=revoke.bin
+[1797044723.316227000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.316265000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.316274000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.316282000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.316290000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.316302000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.316311000] [CAPABILITY] user=Barbie file=revoke.bin query=WRITE result=granted stage=initial
+[1797044723.316317000] [LOCK] REQUEST file=revoke.bin user=Barbie mode=WRITE ticket=2 readers=1 writer=none
+[1797044723.316322000] [LOCK] WAITING file=revoke.bin user=Barbie mode=WRITE ticket=2 readers=1 writer=none
+[1797044723.321537000] [TRANSFER] fd=17 bytes=131072/131072
+[1797044723.322380000] [COMMAND] user=Ken command=changemode file=revoke.bin
+[1797044723.322409000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.322417000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.322424000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.322432000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.322439000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.322445000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.322453000] [CAPABILITY][BEFORE] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.322458000] [CAPABILITY][BEFORE] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.322464000] [CAPABILITY][BEFORE] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.322474000] [CAPABILITY][BEFORE] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.322480000] [CAPABILITY][BEFORE] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.322485000] [CAPABILITY][BEFORE] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.322493000] [CAPABILITY][AFTER] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.322498000] [CAPABILITY][AFTER] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.322503000] [CAPABILITY][AFTER] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.322508000] [CAPABILITY][AFTER] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.322513000] [CAPABILITY][AFTER] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.322519000] [CAPABILITY][AFTER] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.322666000] [TRANSFER] file=revoke.bin user=Alice READ COMPLETE
+[1797044723.322679000] [LOCK] RELEASED file=revoke.bin user=Alice mode=READ ticket=0 readers=0 writer=none
+[1797044723.322710000] [LOCK] ACQUIRED file=revoke.bin user=Barbie mode=WRITE ticket=2 readers=0 writer=Barbie
+[1797044723.322722000] [CAPABILITY] user=Barbie file=revoke.bin query=WRITE result=denied stage=recheck
+[1797044723.322732000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.322743000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.322752000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.322762000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.322772000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.322781000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.322789000] [LOCK] RELEASED file=revoke.bin user=Barbie mode=WRITE ticket=0 readers=0 writer=none
+[1797044723.322798000] [DENIED] user=Barbie Reason: Capability revoked while waiting
+[1797044723.323156000] [COMMAND] user=Ken command=read file=revoke.bin
+[1797044723.323169000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.323177000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.323184000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.323190000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.323196000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.323202000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.323208000] [CAPABILITY] user=Ken file=revoke.bin query=READ result=granted stage=initial
+[1797044723.323214000] [LOCK] REQUEST file=revoke.bin user=Ken mode=READ ticket=3 readers=0 writer=none
+[1797044723.323219000] [LOCK] ACQUIRED file=revoke.bin user=Ken mode=READ ticket=3 readers=1 writer=none
+[1797044723.323223000] [CAPABILITY] user=Ken file=revoke.bin query=READ result=granted stage=recheck
+[1797044723.323229000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.323235000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.323240000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.323246000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.323252000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.323258000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.520455000] [TRANSFER] fd=5 bytes=131072/131072
+[1797044723.520667000] [TRANSFER] file=revoke.bin user=Ken READ COMPLETE
+[1797044723.520695000] [LOCK] RELEASED file=revoke.bin user=Ken mode=READ ticket=0 readers=0 writer=none
+[1797044723.523225000] [COMMAND] user=Ken command=create file=fair.bin
+[1797044723.523290000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw
+[1797044723.523300000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.523309000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.523349000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.523357000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.523365000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw
+[1797044723.523619000] [CAPABILITY][CREATE] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw
+[1797044723.523631000] [CAPABILITY][CREATE] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.523637000] [CAPABILITY][CREATE] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.523644000] [CAPABILITY][CREATE] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.523650000] [CAPABILITY][CREATE] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.523656000] [CAPABILITY][CREATE] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.523936000] [COMMAND] user=Ken command=write file=fair.bin
+[1797044723.523962000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw
+[1797044723.523970000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.524103000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.524122000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.524136000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.524146000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.524157000] [CAPABILITY] user=Ken file=fair.bin query=WRITE result=granted stage=initial
+[1797044723.524166000] [LOCK] REQUEST file=fair.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044723.524175000] [LOCK] ACQUIRED file=fair.bin user=Ken mode=WRITE ticket=0 readers=0 writer=Ken
+[1797044723.524183000] [CAPABILITY] user=Ken file=fair.bin query=WRITE result=granted stage=recheck
+[1797044723.524195000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw
+[1797044723.524704000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.524731000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.524743000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.524753000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.524763000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.722391000] [TRANSFER] fd=5 bytes=131072/131072
+[1797044723.723078000] [TRANSFER] file=fair.bin user=Ken WRITE COMMITTED
+[1797044723.723093000] [LOCK] RELEASED file=fair.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044723.724003000] [LOGIN] user=Alice group=AOS-students fd=19
+[1797044723.724217000] [LOGIN] user=Bob group=CSE-students fd=20
+[1797044723.724401000] [LOGIN] user=Carol group=CSE-students fd=21
+[1797044723.724511000] [COMMAND] user=Alice command=read file=fair.bin
+[1797044723.724524000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw
+[1797044723.724533000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.724541000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.724548000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.724556000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.724562000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.724567000] [CAPABILITY] user=Alice file=fair.bin query=READ result=granted stage=initial
+[1797044723.724573000] [LOCK] REQUEST file=fair.bin user=Alice mode=READ ticket=1 readers=0 writer=none
+[1797044723.724578000] [LOCK] ACQUIRED file=fair.bin user=Alice mode=READ ticket=1 readers=1 writer=none
+[1797044723.724582000] [CAPABILITY] user=Alice file=fair.bin query=READ result=granted stage=recheck
+[1797044723.724587000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw
+[1797044723.724592000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.724597000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.724602000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.724606000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.724611000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.917031000] [COMMAND] user=Bob command=write file=fair.bin
+[1797044723.917115000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw
+[1797044723.917139000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.917157000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.917174000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.917191000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.917220000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.917239000] [CAPABILITY] user=Bob file=fair.bin query=WRITE result=granted stage=initial
+[1797044723.917255000] [LOCK] REQUEST file=fair.bin user=Bob mode=WRITE ticket=2 readers=1 writer=none
+[1797044723.917269000] [LOCK] WAITING file=fair.bin user=Bob mode=WRITE ticket=2 readers=1 writer=none
+[1797044723.922901000] [TRANSFER] fd=19 bytes=131072/131072
+[1797044723.922942000] [COMMAND] user=Carol command=read file=fair.bin
+[1797044723.922998000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw
+[1797044723.923011000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.923021000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.923030000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.923039000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.923049000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.923057000] [CAPABILITY] user=Carol file=fair.bin query=READ result=granted stage=initial
+[1797044723.923064000] [LOCK] REQUEST file=fair.bin user=Carol mode=READ ticket=3 readers=1 writer=none
+[1797044723.923071000] [LOCK] WAITING file=fair.bin user=Carol mode=READ ticket=3 readers=1 writer=none
+[1797044723.929510000] [TRANSFER] file=fair.bin user=Alice READ COMPLETE
+[1797044723.929545000] [LOCK] RELEASED file=fair.bin user=Alice mode=READ ticket=0 readers=0 writer=none
+[1797044723.929569000] [LOCK] ACQUIRED file=fair.bin user=Bob mode=WRITE ticket=2 readers=0 writer=Bob
+[1797044723.929587000] [CAPABILITY] user=Bob file=fair.bin query=WRITE result=granted stage=recheck
+[1797044723.929598000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw
+[1797044723.929607000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.929615000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.929623000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.929632000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.929641000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.936331000] [TRANSFER] fd=20 bytes=1/1
+[1797044723.937186000] [TRANSFER] file=fair.bin user=Bob WRITE COMMITTED
+[1797044723.937210000] [LOCK] RELEASED file=fair.bin user=Bob mode=WRITE ticket=0 readers=0 writer=none
+[1797044723.937245000] [LOCK] ACQUIRED file=fair.bin user=Carol mode=READ ticket=3 readers=1 writer=none
+[1797044723.937272000] [CAPABILITY] user=Carol file=fair.bin query=READ result=granted stage=recheck
+[1797044723.937291000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw
+[1797044723.937309000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.937326000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.937343000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.937361000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.937376000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.943161000] [TRANSFER] fd=21 bytes=1/1
+[1797044723.943248000] [TRANSFER] file=fair.bin user=Carol READ COMPLETE
+[1797044723.943265000] [LOCK] RELEASED file=fair.bin user=Carol mode=READ ticket=0 readers=0 writer=none
+[1797044723.948182000] [COMMAND] user=Ken command=create file=demo10.bin
+[1797044723.948218000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw
+[1797044723.948230000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948241000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948251000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948261000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948270000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948499000] [CAPABILITY][CREATE] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw demo10.bin:rw
+[1797044723.948508000] [CAPABILITY][CREATE] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948516000] [CAPABILITY][CREATE] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948524000] [CAPABILITY][CREATE] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948531000] [CAPABILITY][CREATE] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948539000] [CAPABILITY][CREATE] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948845000] [COMMAND] user=Ken command=write file=demo10.bin
+[1797044723.948866000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw demo10.bin:rw
+[1797044723.948878000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948887000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948896000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948904000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948913000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948923000] [CAPABILITY] user=Ken file=demo10.bin query=WRITE result=granted stage=initial
+[1797044723.948930000] [LOCK] REQUEST file=demo10.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044723.948937000] [LOCK] ACQUIRED file=demo10.bin user=Ken mode=WRITE ticket=0 readers=0 writer=Ken
+[1797044723.948944000] [CAPABILITY] user=Ken file=demo10.bin query=WRITE result=granted stage=recheck
+[1797044723.948953000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw demo10.bin:rw
+[1797044723.948960000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948967000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948974000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948981000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044723.948988000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044725.539327000] [TRANSFER] fd=5 bytes=1048576/10485760
+[1797044727.120387000] [TRANSFER] fd=5 bytes=2097152/10485760
+[1797044728.709002000] [TRANSFER] fd=5 bytes=3145728/10485760
+[1797044730.322742000] [TRANSFER] fd=5 bytes=4194304/10485760
+[1797044731.907953000] [TRANSFER] fd=5 bytes=5242880/10485760
+[1797044733.491937000] [TRANSFER] fd=5 bytes=6291456/10485760
+[1797044735.081896000] [TRANSFER] fd=5 bytes=7340032/10485760
+[1797044736.651332000] [TRANSFER] fd=5 bytes=8388608/10485760
+[1797044738.232088000] [TRANSFER] fd=5 bytes=9437184/10485760
+[1797044739.810354000] [TRANSFER] fd=5 bytes=10485760/10485760
+[1797044739.811068000] [TRANSFER] file=demo10.bin user=Ken WRITE COMMITTED
+[1797044739.811081000] [LOCK] RELEASED file=demo10.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044739.811243000] [COMMAND] user=Ken command=read file=demo10.bin
+[1797044739.811260000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw demo10.bin:rw
+[1797044739.811270000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044739.811278000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044739.811285000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044739.811293000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044739.811300000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044739.811307000] [CAPABILITY] user=Ken file=demo10.bin query=READ result=granted stage=initial
+[1797044739.811314000] [LOCK] REQUEST file=demo10.bin user=Ken mode=READ ticket=1 readers=0 writer=none
+[1797044739.811321000] [LOCK] ACQUIRED file=demo10.bin user=Ken mode=READ ticket=1 readers=1 writer=none
+[1797044739.811327000] [CAPABILITY] user=Ken file=demo10.bin query=READ result=granted stage=recheck
+[1797044739.811334000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw demo10.bin:rw
+[1797044739.811340000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044739.811346000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044739.811353000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044739.811359000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044739.811365000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044741.395821000] [TRANSFER] fd=5 bytes=1048576/10485760
+[1797044742.971109000] [TRANSFER] fd=5 bytes=2097152/10485760
+[1797044744.542862000] [TRANSFER] fd=5 bytes=3145728/10485760
+[1797044746.122050000] [TRANSFER] fd=5 bytes=4194304/10485760
+[1797044747.698442000] [TRANSFER] fd=5 bytes=5242880/10485760
+[1797044749.269593000] [TRANSFER] fd=5 bytes=6291456/10485760
+[1797044750.843195000] [TRANSFER] fd=5 bytes=7340032/10485760
+[1797044752.428745000] [TRANSFER] fd=5 bytes=8388608/10485760
+[1797044754.004698000] [TRANSFER] fd=5 bytes=9437184/10485760
+[1797044755.603528000] [TRANSFER] fd=5 bytes=10485760/10485760
+[1797044755.603632000] [TRANSFER] file=demo10.bin user=Ken READ COMPLETE
+[1797044755.603649000] [LOCK] RELEASED file=demo10.bin user=Ken mode=READ ticket=0 readers=0 writer=none
+[1797044755.606563000] [COMMAND] user=Ken command=create file=reset.bin
+[1797044755.606606000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw demo10.bin:rw
+[1797044755.606619000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044755.606630000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044755.606640000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044755.606651000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044755.606660000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw
+[1797044755.606874000] [CAPABILITY][CREATE] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw demo10.bin:rw reset.bin:rw
+[1797044755.606886000] [CAPABILITY][CREATE] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.606896000] [CAPABILITY][CREATE] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.606905000] [CAPABILITY][CREATE] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.606915000] [CAPABILITY][CREATE] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.606925000] [CAPABILITY][CREATE] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.607089000] [COMMAND] user=Ken command=write file=reset.bin
+[1797044755.607112000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw demo10.bin:rw reset.bin:rw
+[1797044755.607124000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.607134000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.607143000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.607151000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.607161000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.607170000] [CAPABILITY] user=Ken file=reset.bin query=WRITE result=granted stage=initial
+[1797044755.607178000] [LOCK] REQUEST file=reset.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044755.607187000] [LOCK] ACQUIRED file=reset.bin user=Ken mode=WRITE ticket=0 readers=0 writer=Ken
+[1797044755.607195000] [CAPABILITY] user=Ken file=reset.bin query=WRITE result=granted stage=recheck
+[1797044755.607205000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw demo10.bin:rw reset.bin:rw
+[1797044755.607214000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.607222000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.607231000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.607240000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.607248000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.805694000] [TRANSFER] fd=5 bytes=131072/131072
+[1797044755.806428000] [TRANSFER] file=reset.bin user=Ken WRITE COMMITTED
+[1797044755.806444000] [LOCK] RELEASED file=reset.bin user=Ken mode=WRITE ticket=0 readers=0 writer=none
+[1797044755.807121000] [LOGIN] user=Alice group=AOS-students fd=22
+[1797044755.807324000] [LOGIN] user=Bob group=CSE-students fd=23
+[1797044755.807417000] [COMMAND] user=Alice command=read file=reset.bin
+[1797044755.807436000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw demo10.bin:rw reset.bin:rw
+[1797044755.807445000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.807452000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.807460000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.807467000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.807474000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.807481000] [CAPABILITY] user=Alice file=reset.bin query=READ result=granted stage=initial
+[1797044755.807486000] [LOCK] REQUEST file=reset.bin user=Alice mode=READ ticket=1 readers=0 writer=none
+[1797044755.807492000] [LOCK] ACQUIRED file=reset.bin user=Alice mode=READ ticket=1 readers=1 writer=none
+[1797044755.807497000] [CAPABILITY] user=Alice file=reset.bin query=READ result=granted stage=recheck
+[1797044755.807503000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw demo10.bin:rw reset.bin:rw
+[1797044755.807509000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.807518000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.807523000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.807529000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.807536000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.807765000] [COMMAND] user=Bob command=write file=reset.bin
+[1797044755.807815000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw demo10.bin:rw reset.bin:rw
+[1797044755.807847000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.807859000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.807869000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.807882000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.807890000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.807897000] [CAPABILITY] user=Bob file=reset.bin query=WRITE result=granted stage=initial
+[1797044755.807904000] [LOCK] REQUEST file=reset.bin user=Bob mode=WRITE ticket=2 readers=1 writer=none
+[1797044755.807911000] [LOCK] WAITING file=reset.bin user=Bob mode=WRITE ticket=2 readers=1 writer=none
+[1797044755.820090000] [TRANSFER] file=reset.bin user=Alice READ FAILED
+[1797044755.820153000] [LOCK] RELEASED file=reset.bin user=Alice mode=READ ticket=0 readers=0 writer=none
+[1797044755.820174000] [DISCONNECT] user=Alice fd=22
+[1797044755.820176000] [LOCK] ACQUIRED file=reset.bin user=Bob mode=WRITE ticket=2 readers=0 writer=Bob
+[1797044755.820207000] [CAPABILITY] user=Bob file=reset.bin query=WRITE result=granted stage=recheck
+[1797044755.820218000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw demo10.bin:rw reset.bin:rw
+[1797044755.820227000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.820236000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.820245000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.820254000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.820263000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.826810000] [TRANSFER] fd=23 bytes=1/1
+[1797044755.827323000] [TRANSFER] file=reset.bin user=Bob WRITE COMMITTED
+[1797044755.827334000] [LOCK] RELEASED file=reset.bin user=Bob mode=WRITE ticket=0 readers=0 writer=none
+[1797044755.827454000] [COMMAND] user=Ken command=read file=reset.bin
+[1797044755.827469000] [CAPABILITY][OPERATION] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw demo10.bin:rw reset.bin:rw
+[1797044755.827479000] [CAPABILITY][OPERATION] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.827486000] [CAPABILITY][OPERATION] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.827495000] [CAPABILITY][OPERATION] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.827502000] [CAPABILITY][OPERATION] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.827509000] [CAPABILITY][OPERATION] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.827516000] [CAPABILITY] user=Ken file=reset.bin query=READ result=granted stage=initial
+[1797044755.827523000] [LOCK] REQUEST file=reset.bin user=Ken mode=READ ticket=3 readers=0 writer=none
+[1797044755.827530000] [LOCK] ACQUIRED file=reset.bin user=Ken mode=READ ticket=3 readers=1 writer=none
+[1797044755.827536000] [CAPABILITY] user=Ken file=reset.bin query=READ result=granted stage=recheck
+[1797044755.827546000] [CAPABILITY][QUERY] Ken: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw revoke.bin:rw fair.bin:rw demo10.bin:rw reset.bin:rw
+[1797044755.827553000] [CAPABILITY][QUERY] Barbie: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.827560000] [CAPABILITY][QUERY] Alice: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.827567000] [CAPABILITY][QUERY] Bob: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.827574000] [CAPABILITY][QUERY] David: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.827591000] [CAPABILITY][QUERY] Carol: rr.bin:rw rw.bin:rw wr.bin:rw ww.bin:rw diff_a.bin:rw diff_b.bin:rw disconnect.bin:rw fair.bin:rw reset.bin:rw
+[1797044755.833941000] [TRANSFER] fd=5 bytes=1/1
+[1797044755.834012000] [TRANSFER] file=reset.bin user=Ken READ COMPLETE
+[1797044755.834021000] [LOCK] RELEASED file=reset.bin user=Ken mode=READ ticket=0 readers=0 writer=none
+[1797044756.387320000] [DISCONNECT] user=Ken fd=5
+[1797044756.387352000] [DISCONNECT] user=Alice fd=11
+[1797044756.387364000] [DISCONNECT] user=Bob fd=14
+[1797044756.387337000] [DISCONNECT] user=Barbie fd=8
+[1797044756.387342000] [DISCONNECT] user=Alice fd=9
+[1797044756.387345000] [DISCONNECT] user=Bob fd=10
+[1797044756.387325000] [DISCONNECT] user=Barbie fd=6
+[1797044756.387359000] [DISCONNECT] user=Alice fd=13
+[1797044756.387363000] [DISCONNECT] user=Bob fd=12
+[1797044756.387366000] [DISCONNECT] user=Alice fd=15
+[1797044756.387328000] [DISCONNECT] user=Alice fd=7
+[1797044756.387372000] [DISCONNECT] user=Bob fd=16
+[1797044756.387383000] [DISCONNECT] user=Alice fd=17

@@ -1,0 +1,8 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "C_Cpp.default.cStandard": "c11",
+    "C_Cpp.default.defines": [
+        "_POSIX_C_SOURCE=200809L",
+        "_DARWIN_C_SOURCE"
+    ]
+}

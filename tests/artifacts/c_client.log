@@ -1,0 +1,25 @@
+OK Ken AOS-students
+Commands: create FILE MODE, read FILE, write FILE o/a, changemode FILE MODE, ls, whoami, help, exit
+Ken> OK Created cli.bin
+Ken> READY
+OK Write complete
+Ken> DATA 21
+OK Read complete
+Saved client_files/Ken/cli.bin (21 bytes)
+Ken> LIST 5
+Filename Owner Group Mode Bytes Created(epoch) Modified(epoch)
+cap.txt Ken AOS-students rw---- 11 1797044719 1797044719
+empty.bin Ken AOS-students rw---- 0 1797044719 1797044719
+large.bin Ken AOS-students rw---- 10485760 1797044719 1797044720
+fragment.bin Ken AOS-students rw---- 32771 1797044720 1797044720
+cli.bin Ken AOS-students rwr--- 21 1797044720 1797044720
+Ken> OK Ken AOS-students
+Ken> OK create FILE MODE | read FILE | write FILE o/a | changemode FILE MODE | ls | whoami | help | exit
+Ken> OK Bye
+
+OK Barbie AOS-students
+Commands: create FILE MODE, read FILE, write FILE o/a, changemode FILE MODE, ls, whoami, help, exit
+Barbie> DATA 21
+OK Read complete
+Saved client_files/Barbie/cli.bin (21 bytes)
+Barbie> OK Bye

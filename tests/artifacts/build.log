@@ -1,0 +1,10 @@
+$ make clean
+rm -f server client *.o
+$ make
+cc -std=c11 -Wall -Wextra -Wpedantic -O2 -pthread -D_POSIX_C_SOURCE=200809L -D_DARWIN_C_SOURCE  -c -o server.o server.c
+cc -std=c11 -Wall -Wextra -Wpedantic -O2 -pthread -D_POSIX_C_SOURCE=200809L -D_DARWIN_C_SOURCE  -c -o common.o common.c
+cc -std=c11 -Wall -Wextra -Wpedantic -O2 -pthread -D_POSIX_C_SOURCE=200809L -D_DARWIN_C_SOURCE  -c -o capability.o capability.c
+cc -std=c11 -Wall -Wextra -Wpedantic -O2 -pthread -D_POSIX_C_SOURCE=200809L -D_DARWIN_C_SOURCE  -c -o synchronization.o synchronization.c
+cc   server.o common.o capability.o synchronization.o  -pthread -o server
+cc -std=c11 -Wall -Wextra -Wpedantic -O2 -pthread -D_POSIX_C_SOURCE=200809L -D_DARWIN_C_SOURCE  -c -o client.o client.c
+cc   client.o common.o  -pthread -o client
