@@ -90,15 +90,3 @@ write data.bin o
 跟 TA 說：「同一個檔案有自己的讀寫鎖。兩個 Reader 可以一起持鎖，Writer 則要獨占。Demo 模式放慢傳輸，讓等待和持鎖區間能在日誌中看清楚。」
 
 如果第一個操作已完成才送第二個指令，這輪可能只看到接續操作。重做該列並更快切換視窗。若要重做整套同步，先用 Ken `write data.bin o` 將 Server 檔案恢復成 10 MiB，或直接從第 2 節另開一輪。
-
-## 6. TA 問程式碼時看這裡
-
-| 檔案與函式 | 一句話講法 |
-|---|---|
-| `server.c` 的 `main()`、`session()` | 用 C TCP Socket 接受連線，每個 Client 由獨立 thread 處理。 |
-| `server.c` 的 `create_file()`、`read_file()`、`write_file()` | Server 實際建立、讀取和寫入共用目錄裡的檔案。寫入完整後才提交。 |
-| `capability.c` 的 `capability_update()`、`capability_check()` | 前者更新每位使用者的權限清單，後者查詢操作要求的讀或寫權限。 |
-| `synchronization.c` 的 `file_lock_acquire()`、`file_lock_release()` | mutex、condition variable 和排隊號碼共同控制讀寫鎖。 |
-| `server.c` 的 `authorize()` | 取得鎖後重查權限，處理 Client 等待時 Owner 變更權限的情況。 |
-
-結束時，各 Client 輸入 `exit`，Server 分頁按 `Ctrl+C`。完整的這次展示輸出可回到 Demo 目錄查看 `server-demo.log`。正式展示前可在專案目錄跑 `make test` 做自動驗收，現場用上面的步驟展示實際行為。
